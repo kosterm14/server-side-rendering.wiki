@@ -18,3 +18,8 @@ Diego:
 
 ## (10/03) Code review
 Ik heb een code review gedaan en de issues zijn [hier ](https://github.com/kosterm14/server-side-rendering/issues) te vinden
+
+De issues waren:
+- Alts toevoegen aan je images
+- Open je <body> in je head.ejs
+- Maak je website responsive
