@@ -1,3 +1,10 @@
 Opdracht: User stories uitwerken op basis van dynamische data uit een API. Vertrekpunt is een overzichtspagina van de belangrijkste content met verwijzingen naar detailpagina's.
 
 User story: [#23 Als docent wil ik details van een werkvorm kunnen bekijken, zodat ik kan beoordelen of die bij een les past.](https://github.com/fdnd-agency/visual-thinking/issues/23)
+
+De opdracht is op het [Miro board](https://miro.com/app/board/uXjVPhWkx3k=/) te vinden samen met de feedback die ik kreeg op mijn design van vorig semester.
+
+Deze feedback is:
+- Gebruik iconen in huisstijl voor de pijltjes
+- Houd overal de correcte lettertypes en lettergrootte aan: kijk nog eens naar het oorspronkelijke prototype
+- Achtergrondafbeelding nu uit proportie (mag ook helemaal weg!)
