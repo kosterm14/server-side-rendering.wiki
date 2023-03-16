@@ -15,3 +15,6 @@ Diego:
 - Indelen van CSS
 - Comments
 - Custom properties
+
+## (10/03) Code review
+Ik heb een code review gedaan en de issues zijn [hier ](https://github.com/kosterm14/server-side-rendering/issues) te vinden
