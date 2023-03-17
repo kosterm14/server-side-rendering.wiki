@@ -29,7 +29,7 @@ Tekenen is een manier om simpel en to-the-point te communiceren en wordt in de p
 De doelstelling van dit project is dat zowel studenten als docenten aan de hand van verschillende werkvormen, mini-cursussen en kennisclips visueel leren denken en communiceren.
 
 # 6. Oplevering
-Op vrijdag 14 oktober lever ik een volledig functionele webpagina in, gecodeerd in HTML, CSS en/of Javascript. Ik lever een pagina in met voorbeeldopdrachten zodat de student kan zien wat de bedoeling is van de werkvorm. Dit is een van de vier user story's. Deze pagina baseer ik op het vooraf geleverde Figma ontwerp. Deze webpagina zal werken op apparaten van verschillende afmetingen.
+Op vrijdag 17 Maart lever ik een volledig functionele webpagina in, gecodeerd in HTML, CSS en/of Javascript. Ik lever een pagina in met voorbeeldopdrachten zodat de student kan zien wat de bedoeling is van de werkvorm. Dit is een van de vier user story's. Deze pagina baseer ik op het vooraf geleverde Figma ontwerp. Deze webpagina zal werken op apparaten van verschillende afmetingen.
 
 Ik zal geen specifieke tone of voice gebruiken, maar ik zorg er wel voor dat ik de huisstijl over het hele ontwerp aan blijf houden.
 
