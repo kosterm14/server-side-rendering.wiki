@@ -23,3 +23,18 @@ De issues waren:
 - Alts toevoegen aan je images
 - Open je <body> in je head.ejs
 - Maak je website responsive
+
+## (17/03) Retrospect
+### Bewijslast
+
+Je luistert en vraagt door, neemt wat een ander zegt serieus:
+- Ik heb een debriefing gemaakt van de briefing van de opdrachtgever.
+
+Je kan ontwerpkeuzes, eigen ideeën en producten begrijpelijk overbrengen aan belanghebbenden:
+- Ik heb een Figma prototype gemaakt om mijn ideeën over te brengen.
+
+Je combineert aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren:
+- Ik heb gebruik gemaakt van een API om de data in mijn website te krijgen.
+
+### Leervragen:
+- Beter worden in het schrijven en aanpassen van de code in mijn index.js i.p.v. het blind overnemen van de code van Justus.
