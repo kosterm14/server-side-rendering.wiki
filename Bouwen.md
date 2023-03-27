@@ -2,7 +2,7 @@
 
 Omdat er geen mogelijkheid was om de individuele slugs te gebruiken uit [de API](https://api.visualthinking.fdnd.nl/api/v1/methods?first=1000) heb ik ervoor gekozen om alleen de data in te laden die ik nodig had met behulp van if statements.
 
-```
+``` node
 <section class="flex">
         <% methods.forEach(method=> { %>
             <% if (method.slug=="roadmap" ) {%>
@@ -18,7 +18,7 @@ In de code hierboven wordt alleen de foto (template.url) van de method ingeladen
 
 Ik heb gebruik gemaakt van for each loops om data uit de arrays te halen
 
-```
+``` node
 <section class="tags-s">
             <% methods.forEach(method=> { %>
                 <% method.steps.forEach(step=> { %>
@@ -40,7 +40,7 @@ In de code hierboven vraag ik voor elke method in de array methods de data op, i
 
 Ik heb een carousel aangemaakt waarin ik alle images apart op elkaar inlaadt en die met javascript beweeg.
 
-```
+``` node
 <section class="carousel-container">
             <ul class="carousel-list">
                 <li class="carousel-slide current-slide">
