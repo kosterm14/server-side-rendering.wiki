@@ -38,3 +38,4 @@ Je combineert aangeboden principes en conventies op het gebied van frontend, int
 
 ### Leervragen:
 - Beter worden in het schrijven en aanpassen van de code in mijn index.js i.p.v. het blind overnemen van de code van Justus.
+- Mobile first beginnen met mijn ontwerpen
