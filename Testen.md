@@ -1,3 +1,7 @@
+* [(10/03) Best practices](https://github.com/kosterm14/server-side-rendering/wiki/Testen#1003-best-practices)
+* [(10/03) Code review](https://github.com/kosterm14/server-side-rendering/wiki/Testen#1003-code-review)
+* [(17/03) Retrospect](https://github.com/kosterm14/server-side-rendering/wiki/Testen#1703-retrospect)
+
 ## (10/03) Best practices
 ### Ik heb met Danique en Diego een lijstje gemaakt van de best practices die we geleerd hebben in semester 1
 
