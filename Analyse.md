@@ -1,7 +1,7 @@
-Opdracht
-API
-User story
-Feedback vorig semester
+* [Opdracht](https://github.com/kosterm14/server-side-rendering/wiki/Analyse#opdracht)
+* [API](https://github.com/kosterm14/server-side-rendering/wiki/Analyse#api)
+* [User story](https://github.com/kosterm14/server-side-rendering/wiki/Analyse#user-story)
+* [Feedback vorig semester](https://github.com/kosterm14/server-side-rendering/wiki/Analyse#feedback-vorig-semester)
 
 ## Opdracht
 User stories uitwerken op basis van dynamische data uit een API. Vertrekpunt is een overzichtspagina van de belangrijkste content met verwijzingen naar detailpagina's.
