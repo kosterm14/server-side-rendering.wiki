@@ -1,3 +1,6 @@
+* [Ontwerp](https://github.com/kosterm14/server-side-rendering/wiki/Ontwerpen#ontwerp)
+* [Progressie](https://github.com/kosterm14/server-side-rendering/wiki/Ontwerpen#progressie)
+
 ## Ontwerp
 Hier is een [Figma ontwerp](https://www.figma.com/proto/BcmZb4clafkTX1UM1GN3F2/Prototype-v3-Visual-Thinking-in-het-HBO?node-id=6-716&starting-point-node-id=21%3A995&scaling=scale-down) te vinden van de user story die ik uit ga werken.
 
