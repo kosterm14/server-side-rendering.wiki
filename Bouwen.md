@@ -1,3 +1,7 @@
+* [If statements](https://github.com/kosterm14/server-side-rendering/wiki/Bouwen#if-statements)
+* [For each loops](https://github.com/kosterm14/server-side-rendering/wiki/Bouwen#for-each-loops)
+* [Carousel](https://github.com/kosterm14/server-side-rendering/wiki/Bouwen#carousel)
+
 ## If statements
 
 Omdat er geen mogelijkheid was om de individuele slugs te gebruiken uit [de API](https://api.visualthinking.fdnd.nl/api/v1/methods?first=1000) heb ik ervoor gekozen om alleen de data in te laden die ik nodig had met behulp van if statements.
