@@ -7,7 +7,7 @@
 User stories uitwerken op basis van dynamische data uit een API. Vertrekpunt is een overzichtspagina van de belangrijkste content met verwijzingen naar detailpagina's.
 
 ## API
-De API die ik hiervoor ga gebruiken is [hier](https://api.visualthinking.fdnd.nl/api/v1/methods?first=1000) te vinden.
+De API die ik hiervoor ga gebruiken is de Visual Thinking API die [hier](https://api.visualthinking.fdnd.nl/api/v1/methods?first=1000) te vinden is.
 
 ## User story
 User story: [#23 Als docent wil ik details van een werkvorm kunnen bekijken, zodat ik kan beoordelen of die bij een les past.](https://github.com/fdnd-agency/visual-thinking/issues/23)
