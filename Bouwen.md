@@ -16,7 +16,7 @@ Omdat er geen mogelijkheid was om de individuele slugs te gebruiken uit [de API]
     </section>
 ```
 
-In de code hierboven wordt alleen de foto (template.url) van de method ingeladen die roadmap als slug heeft.
+In de code hierboven wordt alleen de foto (template.url) van de method ingeladen als die roadmap als slug heeft.
 
 ## For each loops
 
